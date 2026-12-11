@@ -1,0 +1,58 @@
+[
+  {
+    "type": "claim form",
+    "file": "claim-form.png",
+    "url": "/mock/claim-form.png",
+    "sha256": "177dfb89d1790761c1b83580e0381db50747c7ce2148248f3c6ac61d6ebf8516",
+    "original_sha256": "630ff5187872cbf91dde7d74db73051d7b47e625938cf7be47a816b2aa4d6887"
+  },
+  {
+    "type": "damage photos",
+    "file": "damage-photos.png",
+    "url": "/mock/damage-photos.png",
+    "sha256": "203357e80b33d5377ef4fb3df7372d36d3ec54aa9311a0d7419fd00c63d0110a",
+    "original_sha256": "16fe07dd1e552a81ec3e8868b79a50ba18fc9ae60f6262e1ac5afeecad2b0cf1"
+  },
+  {
+    "type": "driving license",
+    "file": "driving-license.png",
+    "url": "/mock/driving-license.png",
+    "sha256": "c907e3c8644139430bd879395a18ce63647fa7628484d78e66f9eaa442a19e41",
+    "original_sha256": "b3f3363d44348946ed08e304e9f5828dd32d1b9b7199c8c29df671e9bd6a4794"
+  },
+  {
+    "type": "incident report",
+    "file": "incident-report.png",
+    "url": "/mock/incident-report.png",
+    "sha256": "0983c65fdd6de058aa3f028e1ea74586e60694d4e7fb012b8f38b67de159bbe9",
+    "original_sha256": "c1219a4c05cecf795a5799635eacf20f8f187468f314922af3058de18386393e"
+  },
+  {
+    "type": "police report",
+    "file": "police-report.png",
+    "url": "/mock/police-report.png",
+    "sha256": "eec2f9f5ed91820b26c7faac3559222353c490d16eb71321ece3b02bd8a4763f",
+    "original_sha256": "ca21744555d68471761b420cb6657f965685f4b97ad7db7996e28c20a79f4498"
+  },
+  {
+    "type": "third-party contact",
+    "file": "third-party-contact.png",
+    "url": "/mock/third-party-contact.png",
+    "sha256": "4b95528ec58ff871ec84052b700b39cd1c96400b88fabef254f52e5fbf7f4bbe",
+    "original_sha256": "4c97c9019453e4d921df631cc951df16ee32c24990112c49e168cd9214d5cc35"
+  },
+  {
+    "type": "third-party evidence",
+    "file": "third-party-evidence.png",
+    "url": "/mock/third-party-evidence.png",
+    "sha256": "729df2310b064de97b4f2110dd310d44aeb3f5784dba711147a771f7d0ee7d65",
+    "original_sha256": "b7d6a28e82a3f9d9c325270191230477439e7076146f42e56aa473164c7ca626"
+  },
+  {
+    "type": "vehicle registration",
+    "file": "vehicle-registration.png",
+    "url": "/mock/vehicle-registration.png",
+    "sha256": "e9bbff6fbae018e58938f7a05955313b4a9d57e29ba5af72065d0bff7eb2d7c0",
+    "original_sha256": "9dc08d5721e4e1b15b554a336f4f836d84cffdfc440381dafd54aa8792af7c09"
+  }
+]

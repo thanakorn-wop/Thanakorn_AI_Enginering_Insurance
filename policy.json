@@ -1,0 +1,38 @@
+{
+  "version": "Assignment §5.1 · v1",
+  "rules": {
+    "1": "Covered events are accidental collision, theft, fire, flood and third-party property damage.",
+    "2": "Exclusions are driving under the influence of alcohol or drugs, illegal racing, intentional damage, use outside permitted geographic coverage, and filing more than 30 days after the incident without a valid reason.",
+    "3": "All claims require a claim form, driving license, vehicle registration, damage photos and incident report. Theft also requires a police report. Third-party damage also requires third-party contact information and evidence.",
+    "4": "Standard processing for a clear covered event with complete documents and no flags. Manual review for unclear coverage, missing documents or conflicting information. Fraud review for a suspicious pattern, inconsistent story, repeated claims or severe damage with weak evidence. Rejection review for a clear exclusion. A claim officer reviews the recommendation."
+  },
+  "events": [
+    "collision",
+    "theft",
+    "fire",
+    "flood",
+    "third-party damage"
+  ],
+  "exclusions": [
+    "illegal racing",
+    "alcohol/drug impairment",
+    "intentional damage",
+    "outside geographic coverage"
+  ],
+  "base_documents": [
+    "claim form",
+    "driving license",
+    "vehicle registration",
+    "damage photos",
+    "incident report"
+  ],
+  "conditional_documents": {
+    "theft": [
+      "police report"
+    ],
+    "third-party damage": [
+      "third-party contact",
+      "third-party evidence"
+    ]
+  }
+}

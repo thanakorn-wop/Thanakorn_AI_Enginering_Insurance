@@ -1,0 +1,326 @@
+{
+  "provider_requested": "rules",
+  "cases": 5,
+  "routes_matched": 5,
+  "all_checked_criteria_passed": 5,
+  "ai_drafts_received": 0,
+  "results": [
+    {
+      "input": {
+        "customer": "DEMO-01",
+        "vehicle": "",
+        "incident_date": "",
+        "submitted_date": "",
+        "documents": [
+          "claim form",
+          "vehicle registration",
+          "damage photos"
+        ],
+        "history": "1 claim in 24 months",
+        "observations": [
+          "third_party"
+        ],
+        "exclusion": "",
+        "late_status": "unverified",
+        "late_reason": "",
+        "claim_id": "MC-001",
+        "event": "collision",
+        "description": "A parked vehicle was hit by another car at a shopping mall."
+      },
+      "result": {
+        "claim_id": "MC-001",
+        "policy_version": "Assignment §5.1 · v1",
+        "provider_requested": "rules",
+        "mode": "rules",
+        "rule_ids": [
+          1,
+          3,
+          4
+        ],
+        "rule_reason": "Rule 1 lists this event as covered. The officer should obtain or confirm: driving license, incident report, third-party contact, third-party evidence, Incident date, Claim submitted date. Rule 4 directs the case to manual review.",
+        "output": {
+          "Claim Summary": "A parked vehicle was hit by another car at a shopping mall.",
+          "Initial Coverage Assessment": "Possibly covered",
+          "Missing Information": [
+            "driving license",
+            "incident report",
+            "third-party contact",
+            "third-party evidence",
+            "Incident date",
+            "Claim submitted date"
+          ],
+          "Risk Flags": [],
+          "Recommended Routing": "Manual review",
+          "Reasoning": "unclear coverage, incomplete documents, or conflicting information",
+          "Confidence Level": "Medium"
+        },
+        "elapsed_ms": 0.0
+      },
+      "expected_route": "Manual review",
+      "checks": {
+        "route": true,
+        "coverage": true,
+        "critical_missing": true,
+        "critical_flags": true,
+        "seven_fields": true,
+        "flags_clear_when_expected": true
+      },
+      "assessment": "Matches the checked criteria. Request third-party contacts and evidence. A single earlier claim does not establish a suspicious pattern.",
+      "ai_prose_review": "No live model draft in this result."
+    },
+    {
+      "input": {
+        "customer": "DEMO-02",
+        "vehicle": "",
+        "incident_date": "",
+        "submitted_date": "",
+        "documents": [
+          "claim form",
+          "damage photos",
+          "police report"
+        ],
+        "history": "No prior claims",
+        "observations": [],
+        "exclusion": "illegal racing",
+        "late_status": "unverified",
+        "late_reason": "",
+        "claim_id": "MC-002",
+        "event": "collision",
+        "description": "The customer crashed while participating in an illegal street race."
+      },
+      "result": {
+        "claim_id": "MC-002",
+        "policy_version": "Assignment §5.1 · v1",
+        "provider_requested": "rules",
+        "mode": "rules",
+        "rule_ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rule_reason": "The recorded exclusion (illegal racing) matches rule 2. Route for an officer to verify under rule 4.",
+        "output": {
+          "Claim Summary": "The customer crashed while participating in an illegal street race.",
+          "Initial Coverage Assessment": "Not covered",
+          "Missing Information": [
+            "driving license",
+            "vehicle registration",
+            "incident report",
+            "Incident date",
+            "Claim submitted date"
+          ],
+          "Risk Flags": [
+            "Recorded exclusion: illegal racing"
+          ],
+          "Recommended Routing": "Rejection review",
+          "Reasoning": "clear exclusion applies",
+          "Confidence Level": "High"
+        },
+        "elapsed_ms": 0.0
+      },
+      "expected_route": "Rejection review",
+      "checks": {
+        "route": true,
+        "coverage": true,
+        "critical_missing": true,
+        "critical_flags": true,
+        "seven_fields": true,
+        "flags_clear_when_expected": true
+      },
+      "assessment": "Matches the checked criteria. The confirmed racing exclusion takes priority over the incomplete checklist; an officer must verify it.",
+      "ai_prose_review": "No live model draft in this result."
+    },
+    {
+      "input": {
+        "customer": "DEMO-03",
+        "vehicle": "",
+        "incident_date": "",
+        "submitted_date": "",
+        "documents": [
+          "claim form",
+          "vehicle registration"
+        ],
+        "history": "No prior claims",
+        "observations": [],
+        "exclusion": "",
+        "late_status": "unverified",
+        "late_reason": "",
+        "claim_id": "MC-003",
+        "event": "theft",
+        "description": "A vehicle was reported stolen from a condominium parking area."
+      },
+      "result": {
+        "claim_id": "MC-003",
+        "policy_version": "Assignment §5.1 · v1",
+        "provider_requested": "rules",
+        "mode": "rules",
+        "rule_ids": [
+          1,
+          3,
+          4
+        ],
+        "rule_reason": "Rule 1 lists this event as covered. The officer should obtain or confirm: driving license, damage photos, incident report, police report, Incident date, Claim submitted date. Rule 4 directs the case to manual review.",
+        "output": {
+          "Claim Summary": "A vehicle was reported stolen from a condominium parking area.",
+          "Initial Coverage Assessment": "Possibly covered",
+          "Missing Information": [
+            "driving license",
+            "damage photos",
+            "incident report",
+            "police report",
+            "Incident date",
+            "Claim submitted date"
+          ],
+          "Risk Flags": [],
+          "Recommended Routing": "Manual review",
+          "Reasoning": "unclear coverage, incomplete documents, or conflicting information",
+          "Confidence Level": "Medium"
+        },
+        "elapsed_ms": 0.0
+      },
+      "expected_route": "Manual review",
+      "checks": {
+        "route": true,
+        "coverage": true,
+        "critical_missing": true,
+        "critical_flags": true,
+        "seven_fields": true,
+        "flags_clear_when_expected": true
+      },
+      "assessment": "Matches the checked criteria. Theft is potentially covered. The claim form and registration alone do not satisfy the theft checklist.",
+      "ai_prose_review": "No live model draft in this result."
+    },
+    {
+      "input": {
+        "customer": "DEMO-04",
+        "vehicle": "",
+        "incident_date": "",
+        "submitted_date": "",
+        "documents": [
+          "damage photos"
+        ],
+        "history": "4 claims in 12 months",
+        "observations": [
+          "repeated_claims",
+          "severe_damage",
+          "weak_evidence"
+        ],
+        "exclusion": "",
+        "late_status": "unverified",
+        "late_reason": "",
+        "claim_id": "MC-004",
+        "event": "unknown",
+        "description": "The customer reported severe front-end damage and provided one unclear photo."
+      },
+      "result": {
+        "claim_id": "MC-004",
+        "policy_version": "Assignment §5.1 · v1",
+        "provider_requested": "rules",
+        "mode": "rules",
+        "rule_ids": [
+          1,
+          3,
+          4
+        ],
+        "rule_reason": "Rule 4 calls for specialist review of the recorded signals: Repeated claims reported, Weak evidence, Severe damage with weak evidence. An officer must verify the evidence.",
+        "output": {
+          "Claim Summary": "The customer reported severe front-end damage and provided one unclear photo.",
+          "Initial Coverage Assessment": "Cannot determine",
+          "Missing Information": [
+            "claim form",
+            "driving license",
+            "vehicle registration",
+            "incident report",
+            "Confirmation of incident type",
+            "Incident date",
+            "Claim submitted date"
+          ],
+          "Risk Flags": [
+            "Repeated claims reported",
+            "Weak evidence",
+            "Severe damage with weak evidence"
+          ],
+          "Recommended Routing": "Fraud review",
+          "Reasoning": "suspicious pattern, inconsistent story, repeated claims, or severe damage with weak evidence",
+          "Confidence Level": "Medium"
+        },
+        "elapsed_ms": 0.0
+      },
+      "expected_route": "Fraud review",
+      "checks": {
+        "route": true,
+        "coverage": true,
+        "critical_missing": true,
+        "critical_flags": true,
+        "seven_fields": true,
+        "flags_clear_when_expected": true
+      },
+      "assessment": "Matches the checked criteria. Specialist review is appropriate. Four claims and a poor photo are signals, not proof of fraud.",
+      "ai_prose_review": "No live model draft in this result."
+    },
+    {
+      "input": {
+        "customer": "DEMO-05",
+        "vehicle": "",
+        "incident_date": "2026-01-01",
+        "submitted_date": "2026-02-15",
+        "documents": [
+          "claim form",
+          "vehicle registration",
+          "damage photos"
+        ],
+        "history": "",
+        "observations": [],
+        "exclusion": "",
+        "late_status": "unverified",
+        "late_reason": "",
+        "claim_id": "MC-005",
+        "event": "flood",
+        "description": "Flood damage was reported 45 days after the incident. No reason for the delay was supplied."
+      },
+      "result": {
+        "claim_id": "MC-005",
+        "policy_version": "Assignment §5.1 · v1",
+        "provider_requested": "rules",
+        "mode": "rules",
+        "rule_ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rule_reason": "Filed 45 days after the incident. Rule 1 lists this event as covered. The officer should obtain or confirm: driving license, incident report, Customer claim history, Reason for late submission. Rule 2 requires an assessment of the reason for delay before applying the exclusion. Rule 4 directs the case to manual review.",
+        "output": {
+          "Claim Summary": "Flood damage was reported 45 days after the incident. No reason for the delay was supplied.",
+          "Initial Coverage Assessment": "Possibly covered",
+          "Missing Information": [
+            "driving license",
+            "incident report",
+            "Customer claim history",
+            "Reason for late submission"
+          ],
+          "Risk Flags": [
+            "Late filing; valid reason unverified"
+          ],
+          "Recommended Routing": "Manual review",
+          "Reasoning": "unclear coverage, incomplete documents, or conflicting information",
+          "Confidence Level": "Medium"
+        },
+        "elapsed_ms": 0.0
+      },
+      "expected_route": "Manual review",
+      "checks": {
+        "route": true,
+        "coverage": true,
+        "critical_missing": true,
+        "critical_flags": true,
+        "seven_fields": true,
+        "flags_clear_when_expected": true,
+        "explains_uncertainty": true
+      },
+      "assessment": "Matches the checked criteria. The 45-day interval triggers rule 2. The absence of a stated reason leaves validity unresolved.",
+      "ai_prose_review": "No live model draft in this result."
+    }
+  ]
+}
