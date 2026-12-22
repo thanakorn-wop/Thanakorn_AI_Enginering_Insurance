@@ -126,9 +126,7 @@ async function init() {
   for (const rule of Object.values(catalog.policy.rules)) byId("rules").append(node("li",rule));
   byId("sample").value = "2"; await loadCase(catalog.samples[2].case);
   byId("sample").onchange = async () => {
-    if (!await loadCase(catalog.samples[Number(byId("sample").value)].case)) return;
-    if (byId("provider").value === "rules") evaluate();
-    else clearResult("เลือกเคสแล้ว กดคัดกรองเคลมเพื่อขอคำอธิบายจาก AI");
+    await loadCase(catalog.samples[Number(byId("sample").value)].case);
   };
   byId("new").onclick = () => { byId("sample").selectedIndex=-1; loadCase({event:"unknown",late_status:"unverified"}); field("claim_id").focus(); };
   form.oninput = () => { byId("tag").textContent = field("claim_id").value; clearResult("แก้ไขข้อมูลแล้ว กรุณาคัดกรองอีกครั้ง"); };
@@ -154,7 +152,6 @@ async function init() {
     clearResult("เปลี่ยนหมายเลขเคลมแล้ว ตรวจรายการเอกสารก่อนคัดกรอง");
   });
   byId("ask").onclick = ask;
-  await evaluate();
 }
 let chatRequest=0;
 async function ask(){

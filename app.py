@@ -11,7 +11,7 @@ from urllib.parse import urlsplit
 from assistant_chat import answer
 from triage import DOCS, OBS, POLICY, ROOT, SAMPLES, run
 
-MOCK_FILES = json.loads((ROOT / "mock_documents" / "manifest.json").read_text(encoding="utf-8"))
+MOCK_FILES = json.loads((ROOT / "mock-documents" / "manifest.json").read_text(encoding="utf-8"))
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -46,7 +46,7 @@ class Handler(BaseHTTPRequestHandler):
         files["/documents.js"] = ("documents.js","text/javascript")
         files["/mock-documents.zip"] = ("mock-documents.zip","application/zip")
         for mock in MOCK_FILES:
-            files[mock["url"]] = ("mock_documents/" + mock["file"], "image/png")
+            files[mock["url"]] = ("mock-documents/" + mock["file"], "image/png")
         if path not in files:
             return self.send_json(404, {"error": "Not found."})
         name, mime = files[path]
